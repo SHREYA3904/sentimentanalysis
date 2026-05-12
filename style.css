@@ -1,0 +1,205 @@
+body {
+
+    margin: 0;
+
+    font-family: Arial;
+
+    background:
+    linear-gradient(
+        135deg,
+        #050816,
+        #07152d
+    );
+
+    color: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    padding: 40px;
+}
+
+.container {
+
+    width: 100%;
+
+    max-width: 900px;
+
+    background: #13213c;
+
+    border-radius: 30px;
+
+    padding: 40px;
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,0.5);
+}
+
+h1 {
+
+    font-size: 55px;
+
+    margin-bottom: 10px;
+
+    color: #43b5ff;
+}
+
+.subtitle {
+
+    color: #8ca3c7;
+
+    margin-bottom: 40px;
+
+    font-size: 22px;
+}
+
+.inputSection h3 {
+
+    color: #d7dff0;
+
+    letter-spacing: 2px;
+}
+
+textarea {
+
+    width: 100%;
+
+    height: 160px;
+
+    border-radius: 20px;
+
+    border: 2px solid #274b77;
+
+    background: #07132b;
+
+    color: white;
+
+    padding: 20px;
+
+    font-size: 18px;
+
+    resize: none;
+
+    margin-top: 15px;
+}
+
+.tags {
+
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    margin-top: 20px;
+
+    margin-bottom: 30px;
+}
+
+.tags span {
+
+    background: #23406a;
+
+    padding: 12px 20px;
+
+    border-radius: 30px;
+
+    font-size: 18px;
+}
+
+button {
+
+    width: 100%;
+
+    padding: 22px;
+
+    border: none;
+
+    border-radius: 20px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #43c6ff,
+        #7f7fff
+    );
+
+    color: black;
+
+    font-size: 26px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.resultBox {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap: 25px;
+
+    margin-top: 40px;
+}
+
+.card {
+
+    background: #09172f;
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    text-align: center;
+}
+
+.card h2 {
+
+    font-size: 50px;
+
+    margin: 0;
+}
+
+.card p {
+
+    color: #8ca3c7;
+
+    margin-top: 10px;
+}
+
+.chartBox {
+
+    background: #09172f;
+
+    margin-top: 40px;
+
+    border-radius: 25px;
+
+    padding: 30px;
+}
+
+.recent {
+
+    background: #09172f;
+
+    margin-top: 40px;
+
+    border-radius: 25px;
+
+    padding: 30px;
+}
+
+.recentItem {
+
+    background: #13213c;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    margin-top: 20px;
+}

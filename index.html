@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TweetSense AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🐦 TweetSense</h1>
+
+    <p class="subtitle">
+        Real-time sentiment analysis powered by DistilBERT AI
+    </p>
+
+    <div class="inputSection">
+
+        <h3>ENTER A TWEET</h3>
+
+        <textarea
+            id="tweetInput"
+            placeholder="Type any tweet here... e.g. I love this product so much!"
+        ></textarea>
+
+        <div class="tags">
+
+            <span>😊 Positive</span>
+            <span>😡 Negative</span>
+            <span>😐 Neutral</span>
+            <span>🚀 Tech</span>
+            <span>💢 Angry</span>
+
+        </div>
+
+        <button onclick="analyzeSentiment()">
+
+            ✨ Analyze Sentiment
+
+        </button>
+
+    </div>
+
+    <div class="resultBox">
+
+        <div class="card">
+
+            <h2 id="sentiment">
+
+                --
+            </h2>
+
+            <p>Prediction</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2 id="confidence">
+
+                0%
+            </h2>
+
+            <p>Confidence</p>
+
+        </div>
+
+    </div>
+
+    <div class="chartBox">
+
+        <canvas id="chart"></canvas>
+
+    </div>
+
+    <div class="recent">
+
+        <h2>Recent Analysis</h2>
+
+        <div id="recentList"></div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
